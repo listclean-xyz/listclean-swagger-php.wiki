@@ -126,12 +126,12 @@ catch (Exception $e) {
 GET https://api.listclean.xyz/v1/downloads/{request_id}/{type}?X-Auth-Token={x-auth-token}
 
 #example for downloading clean for request id 430
-wget https://api.listclean.xyz/v1/downloads/430/clean?X-Auth-Token='YOUR-API-KEY' -O ./430-clean.csv
+wget https://api.listclean.xyz/v1/downloads/430/clean?X-Auth-Token=YOUR-API-KEY -O ./430-clean.csv
 
 #example for downloading dirty for request id 430
-wget https://api.listclean.xyz/v1/downloads/430/dirty?X-Auth-Token='YOUR-API-KEY' -O ./430-dirty.csv
+wget https://api.listclean.xyz/v1/downloads/430/dirty?X-Auth-Token=YOUR-API-KEY -O ./430-dirty.csv
 
 #example for downloading unknown for request id 430
-wget https://api.listclean.xyz/v1/downloads/430/unknown?X-Auth-Token='YOUR-API-KEY' -O ./430-unknown.csv
+wget https://api.listclean.xyz/v1/downloads/430/unknown?X-Auth-Token=YOUR-API-KEY -O ./430-unknown.csv
 
 ```
